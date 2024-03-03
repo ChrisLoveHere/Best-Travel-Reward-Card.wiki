@@ -1,0 +1,3 @@
+#[Bilt Credit Card Review](https://medium.com/@CryptoApeClub/earn-travel-points-by-paying-your-rent-or-mortgage-with-bilt-credit-card-c4c67eab85e6)
+
+I've been using the Bilt credit card for a while now, and it's genuinely transformed how I view rent payments. Paying my rent earns me points, which I've used for flights and even fitness classes. What stands out is the absence of fees for rent payments, a rarity in the credit card world. The rewards rate on dining and travel is impressive, especially on Bilt Rent Day when rewards double. It's not just a payment tool; it's a rewards machine for expenses I already have. Highly recommend for renters looking to make the most out of their payments.
